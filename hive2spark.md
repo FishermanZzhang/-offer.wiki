@@ -3,7 +3,7 @@
 #### 1.1 hive bug
 1. 日期问题 https://github.com/cloudnativecube/octopus/issues/9#issuecomment-739762776
 2. stddev_samp https://github.com/cloudnativecube/octopus/issues/8#issuecomment-739778044    
-#### 1.2 函数定义不一致
+#### 1.2 函数定义升级
 1. https://github.com/cloudnativecube/octopus/issues/8#issuecomment-742206890
 ### 2. 除法定义升级
 1. https://github.com/cloudnativecube/octopus/issues/9#issuecomment-739853813

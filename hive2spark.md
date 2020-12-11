@@ -7,7 +7,7 @@
 1. https://github.com/cloudnativecube/octopus/issues/8#issuecomment-742206890
 ### 2. 除法定义升级
 1. https://github.com/cloudnativecube/octopus/issues/9#issuecomment-739853813
-### 3. spark 隐式把常量浮点数转成double
+### 3. spark 隐式把常量浮点数转成decimal
 1. https://github.com/cloudnativecube/octopus/issues/7#issuecomment-742944450
 ### 4. spark bugs【需要注意spark-sql 语法】
 1. 缺少必要的alias: https://github.com/cloudnativecube/octopus/issues/10#issuecomment-739800170
